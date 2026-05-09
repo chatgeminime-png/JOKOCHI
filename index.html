@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HostNova | Hosting & Dominios Premium</title>
+    <meta name="description" content="Encuentra el nombre de dominio perfecto y aloja tu sitio web con el mejor rendimiento y seguridad.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <nav class="navbar glass">
+        <div class="logo">HostNova</div>
+        <ul class="nav-links">
+            <li><a href="#dominios">Dominios</a></li>
+            <li><a href="#hosting">Hosting</a></li>
+            <li><a href="#features">Características</a></li>
+        </ul>
+        <a href="#login" class="btn btn-outline">Ingresar</a>
+    </nav>
+
+    <header class="hero">
+        <div class="glow-orb"></div>
+        <div class="hero-content">
+            <h1>Da Vida a tu <span>Visión Digital</span></h1>
+            <p>Registra tu dominio ideal y alójalo en servidores de alto rendimiento con seguridad de grado empresarial.</p>
+            
+            <div class="domain-search glass">
+                <input type="text" id="domain-input" placeholder="Encuentra tu dominio perfecto (ej. mi-idea.com)">
+                <button class="btn btn-primary" id="search-btn">Buscar</button>
+            </div>
+            <div id="search-result" class="search-result hidden"></div>
+        </div>
+    </header>
+
+    <section id="hosting" class="pricing-section">
+        <h2>Planes de Hosting Diseñados para Ti</h2>
+        <div class="pricing-grid">
+            <!-- Basic Plan -->
+            <div class="price-card glass">
+                <h3>Básico</h3>
+                <div class="price"><span>$</span>2.99<span>/mes</span></div>
+                <p>Perfecto para empezar pequeños proyectos.</p>
+                <ul class="features-list">
+                    <li>1 Sitio Web</li>
+                    <li>10 GB SSD Almacenamiento</li>
+                    <li>Certificado SSL Gratis</li>
+                    <li>Soporte 24/7</li>
+                </ul>
+                <button class="btn btn-outline w-100">Elegir Plan</button>
+            </div>
+            
+            <!-- Pro Plan -->
+            <div class="price-card glass popular">
+                <div class="badge">Más Popular</div>
+                <h3>Pro</h3>
+                <div class="price"><span>$</span>5.99<span>/mes</span></div>
+                <p>Ideal para negocios en crecimiento.</p>
+                <ul class="features-list">
+                    <li>Sitios Web Ilimitados</li>
+                    <li>50 GB SSD Almacenamiento</li>
+                    <li>Dominio Gratis (1er año)</li>
+                    <li>Certificado SSL Gratis</li>
+                    <li>Copias de Seguridad Diarias</li>
+                </ul>
+                <button class="btn btn-primary w-100">Elegir Plan</button>
+            </div>
+
+            <!-- Enterprise Plan -->
+            <div class="price-card glass">
+                <h3>Avanzado</h3>
+                <div class="price"><span>$</span>12.99<span>/mes</span></div>
+                <p>Máximo rendimiento para alto tráfico.</p>
+                <ul class="features-list">
+                    <li>Sitios Web Ilimitados</li>
+                    <li>200 GB NVMe Almacenamiento</li>
+                    <li>IP Dedicada</li>
+                    <li>Protección DDoS Avanzada</li>
+                    <li>Soporte Prioritario</li>
+                </ul>
+                <button class="btn btn-outline w-100">Elegir Plan</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features-section">
+        <div class="features-grid">
+            <div class="feature-box glass">
+                <div class="feature-icon">🚀</div>
+                <h4>Velocidad Ultrarrápida</h4>
+                <p>Servidores optimizados con tecnología NVMe para tiempos de carga increíbles.</p>
+            </div>
+            <div class="feature-box glass">
+                <div class="feature-icon">🔒</div>
+                <h4>Seguridad Total</h4>
+                <p>Protección contra malware y ataques DDoS incluida en todos los planes.</p>
+            </div>
+            <div class="feature-box glass">
+                <div class="feature-icon">🎧</div>
+                <h4>Soporte Experto</h4>
+                <p>Nuestro equipo está disponible 24/7 para ayudarte con cualquier problema.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="glass footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">HostNova</div>
+                <p>Empoderando creadores en la web desde 2026.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Empresa</h4>
+                <a href="#">Sobre nosotros</a>
+                <a href="#">Contacto</a>
+                <a href="#">Blog</a>
+            </div>
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <a href="#">Términos de servicio</a>
+                <a href="#">Privacidad</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 HostNova. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
